@@ -61,8 +61,6 @@ npm run preview
 
 Ce dépôt contient uniquement une application frontend. Les boutons de contact utilisent des liens externes vers le téléphone ou WhatsApp ; aucun backend, système de réservation ni traitement de demande de devis n'est intégré.
 
-Avant une utilisation commerciale, il convient de vérifier la cohérence des coordonnées de contact entre les différentes sections, ainsi que les informations et affirmations affichées.
-
 ## Licence
 
 Aucune licence open source n'est actuellement déclarée dans ce dépôt.
