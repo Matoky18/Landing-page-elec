@@ -1,17 +1,68 @@
-# React + Vite
+# Électricien Julien — Landing page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Page de présentation des services d'un électricien, conçue pour rendre les prestations facilement accessibles et faciliter la prise de contact depuis un ordinateur ou un téléphone.
 
-Currently, two official plugins are available:
+## Démonstration
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+[Voir le site en ligne](https://landing-page-elec.vercel.app/)
 
-## React Compiler
+## Prérequis et installation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Git
+- Node.js 22.12+ (ou une autre version compatible avec Vite 7)
+- npm
 
-## Expanding the ESLint configuration
+```bash
+git clone https://github.com/Matoky18/Landing-page-elec.git
+cd Landing-page-elec
+npm ci
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# Electricien-Landing-page" 
+Ouvrir l'adresse locale affichée par Vite dans le terminal.
+
+Pour générer puis prévisualiser la version de production localement :
+
+```bash
+npm run build
+npm run preview
+```
+
+## Utilisation
+
+- Consulter les prestations de dépannage, d'installation et de mise en sécurité électrique.
+- Découvrir les étapes du pré-diagnostic et les informations de contact.
+- Parcourir les sections animées au défilement.
+- Utiliser les boutons de contact : le composant ouvre le composeur téléphonique sur mobile ou WhatsApp sur ordinateur.
+
+## Technologies utilisées
+
+- React 19 — interfaces et composants réutilisables.
+- JavaScript et CSS — interactions, styles et responsive design.
+- GSAP et ScrollTrigger — animations d'entrée et au défilement.
+- Intersection Observer — gestion de la visibilité du bouton de contact flottant.
+- Vite — développement et compilation.
+- Boxicons — icônes.
+
+## Structure du projet
+
+| Fichier ou dossier | Rôle |
+| --- | --- |
+| `src/App.jsx` | Assemblage des sections de la page |
+| `src/Pages/Hello/` | Accueil et bouton de contact flottant |
+| `src/Pages/diagnostic/` | Présentation du pré-diagnostic |
+| `src/Pages/Services/` | Cartes des prestations |
+| `src/Pages/FastService/` | Section d'appel à l'action |
+| `src/Pages/Footer/` | Informations de contact et pied de page |
+| `src/components/` | Boutons, cartes et bandeaux animés réutilisables |
+| `src/assets/` | Ressources visuelles |
+
+## Statut et limites actuelles
+
+Ce dépôt contient uniquement une application frontend. Les boutons de contact utilisent des liens externes vers le téléphone ou WhatsApp ; aucun backend, système de réservation ni traitement de demande de devis n'est intégré.
+
+Avant une utilisation commerciale, il convient de vérifier la cohérence des coordonnées de contact entre les différentes sections, ainsi que les informations et affirmations affichées.
+
+## Licence
+
+Aucune licence open source n'est actuellement déclarée dans ce dépôt.
