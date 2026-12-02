@@ -61,6 +61,3 @@ npm run preview
 
 Ce dépôt contient uniquement une application frontend. Les boutons de contact utilisent des liens externes vers le téléphone ou WhatsApp . Aucun backend n'est intégré.
 
-## Licence
-
-Aucune licence open source n'est actuellement déclarée dans ce dépôt.
