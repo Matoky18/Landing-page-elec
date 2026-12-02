@@ -59,7 +59,7 @@ npm run preview
 
 ## Statut et limites actuelles
 
-Ce dépôt contient uniquement une application frontend. Les boutons de contact utilisent des liens externes vers le téléphone ou WhatsApp ; aucun backend, système de réservation ni traitement de demande de devis n'est intégré.
+Ce dépôt contient uniquement une application frontend. Les boutons de contact utilisent des liens externes vers le téléphone ou WhatsApp . Aucun backend n'est intégré.
 
 ## Licence
 
